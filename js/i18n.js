@@ -22,13 +22,23 @@ const I18N = {
     ios:     'https://apps.apple.com/tr/app/faby-masal-ve-hikaye-olu%C5%9Ftur/id6757192081?l=tr',
     android: 'https://play.google.com/store/apps/details?id=com.ay.masalai&hl=tr'
   },
-  appLinksFor: function (lang) {
-    if (lang === 'tr') return this.appLinks;
-    const hl = { pt: 'pt-BR', zh: 'zh-CN' }[lang] || lang;
+  // Campaign tags (7 Dec 2026): App Store pt/ct shows in App Analytics ›
+  // Campaigns, Play referrer in the acquisition report. ct = web_faby_<page>_<lang>.
+  storeTag: function (links, lang) {
+    const page = /features/.test(location.pathname) ? 'features' : 'home';
+    const ct = 'web_faby_' + page + '_' + lang;
     return {
+      ios: links.ios + (links.ios.indexOf('?') < 0 ? '?' : '&') + 'pt=127572400&ct=' + ct + '&mt=8',
+      android: links.android + '&referrer=' + encodeURIComponent('utm_source=fabyfun.com&utm_medium=web&utm_campaign=' + ct)
+    };
+  },
+  appLinksFor: function (lang) {
+    if (lang === 'tr') return this.storeTag(this.appLinks, lang);
+    const hl = { pt: 'pt-BR', zh: 'zh-CN' }[lang] || lang;
+    return this.storeTag({
       ios: 'https://apps.apple.com/app/id6757192081',
       android: 'https://play.google.com/store/apps/details?id=com.ay.masalai&hl=' + hl
-    };
+    }, lang);
   },
   socialLinks: {
     tr: {
