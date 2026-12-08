@@ -2,44 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.fabyfun.com/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.fabyfun.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fabyfun.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fabyfun.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabyfun.com/en/"/>
   </url>
   <url>
     <loc>https://www.fabyfun.com/en/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.fabyfun.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fabyfun.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fabyfun.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabyfun.com/en/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.fabyfun.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fabyfun.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fabyfun.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabyfun.com/en/"/>
   </url>
   <url>
     <loc>https://www.fabyfun.com/features.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.fabyfun.com/features.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fabyfun.com/en/features.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fabyfun.com/es/features.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabyfun.com/en/features.html"/>
   </url>
   <url>
     <loc>https://www.fabyfun.com/en/features.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.fabyfun.com/features.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fabyfun.com/en/features.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fabyfun.com/es/features.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabyfun.com/en/features.html"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.fabyfun.com/features.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fabyfun.com/en/features.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fabyfun.com/es/features.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabyfun.com/en/features.html"/>
   </url>
   <url>
@@ -221,6 +227,34 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.fabyfun.com/kullanim-sartlari.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fabyfun.com/en/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabyfun.com/en/terms.html"/>
+  </url>
+  <url>
+    <loc>https://www.fabyfun.com/es/features.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.fabyfun.com/features.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabyfun.com/en/features.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fabyfun.com/es/features.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabyfun.com/en/features.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.fabyfun.com/features.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabyfun.com/en/features.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fabyfun.com/es/features.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabyfun.com/en/features.html"/>
+  </url>
+  <url>
+    <loc>https://www.fabyfun.com/es/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.fabyfun.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabyfun.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fabyfun.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabyfun.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.fabyfun.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fabyfun.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fabyfun.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fabyfun.com/en/"/>
   </url>
   <url>
     <loc>https://www.fabyfun.com/es/privacy.html</loc>
